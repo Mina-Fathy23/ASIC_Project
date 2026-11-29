@@ -2,8 +2,8 @@ module hamming_transmitter (
     input clk,
     input rst_n,
     input Tx_start,
-    input Tx_busy,
     input [10:0] Tx_data,
+    output Tx_busy,
     output [14:0] Tx_link_out
 );
 
