@@ -18,6 +18,7 @@ module hamming_transmitter (
     endfunction
 
     parameter IDLE = 2'b00, WORD_0 = 2'b01, WORD_1 = 2'b10;
+    parameter HEADER_DATA = 11'h7EB;
     reg [1:0] cs, ns;
 
     // State transition logic
@@ -39,7 +40,7 @@ module hamming_transmitter (
     end
 
     //output logic
-    assign Tx_link_out = (cs == WORD_0) ? {Tx_data, Hamming_parity_generator(Tx_data)} : 
+    assign Tx_link_out = (cs == WORD_0) ? {HEADER_DATA, Hamming_parity_generator(Tx_data)} : 
                          (cs == WORD_1) ? {Tx_data, Hamming_parity_generator(Tx_data)} : 15'b0;
 
     
