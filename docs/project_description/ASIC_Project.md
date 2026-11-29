@@ -72,6 +72,10 @@ The physical link (tx_link_out[14:0] / rx_link_in[14:0]) operates as a continuou
 
 - After receiving the data bits, the RX returns to monitoring the next packet.
 
+![Receiver FSM Diagram](./Rx_FSM_Diagram.png)
+
+*Figure 3 - Receiver FSM Diagram*
+
 ## Project Milestones and Deliverables:
 
 ## Part I: Introduction (4 Marks)

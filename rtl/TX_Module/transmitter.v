@@ -1,6 +1,6 @@
 module hamming_transmitter (
     input clk,
-    input reset,
+    input rst_n,
     input Tx_start,
     input Tx_busy,
     input [10:0] Tx_data,
@@ -22,8 +22,8 @@ module hamming_transmitter (
     reg [1:0] cs, ns;
 
     // State transition logic
-    always @(posedge clk or posedge reset) begin
-        if (reset)
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n)
             cs <= IDLE;
         else
             cs <= ns;

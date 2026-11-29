@@ -1,0 +1,54 @@
+module hamming_receiver (
+    input clk,
+    input rst_n,
+    input [14:0] Rx_link_in,
+    output [10:0] Rx_data,
+    output RX_error,
+    output Rx_valid
+);
+
+    function Hamming_parity_checker;
+        input [14:0] rx_data;
+        static reg [3:0] parity = 4'b0000;
+        static reg [10:0] data = rx_data[14:4];
+        begin
+            parity[3] = data[0] ^ data[1] ^ data[2] ^ data[4] ^ data[6] ^ data[7] ^ data[10];
+            parity[2] = data[2] ^ data[3] ^ data[4] ^ data[5] ^ data[7] ^ data[9] ^ data[10];
+            parity[1] = data[1] ^ data[2] ^ data[3] ^ data[4] ^ data[6] ^ data[8] ^ data[9];
+            parity[0] = data[0] ^ data[1] ^ data[2] ^ data[3] ^ data[5] ^ data[7] ^ data[8];
+
+            if(parity == rx_data[3:0])
+                Hamming_parity_checker = 1'b1; // No error
+            else
+                Hamming_parity_checker = 1'b0; // Error detected
+        end
+    endfunction
+
+    parameter IDLE = 2'b00, WORD_0 = 2'b01, WORD_1 = 2'b10;
+    parameter HEADER_DATA = 11'h7EB;
+    reg [1:0] cs, ns;
+
+    // State transition logic
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n)
+            cs <= IDLE;
+        else
+            cs <= ns;
+    end
+
+    //Next state logic
+    always @(*) begin
+        case (cs)
+            IDLE: ns    = (Rx_link_in[14:4] == HEADER_DATA) ? WORD_0 : IDLE;
+            WORD_0: ns  = (Hamming_parity_checker(Rx_link_in)) ? WORD_1 : IDLE;
+            WORD_1: ns  = IDLE;
+            default: ns = IDLE;
+        endcase
+    end
+
+    //output logic
+    assign Rx_valid = (cs != IDLE) && Hamming_parity_checker(Rx_link_in);
+    assign RX_error = !(Rx_valid);
+    assign Rx_data = (cs == WORD_1 && Rx_valid) ? Rx_link_in[14:4]: 11'b0;
+
+endmodule
