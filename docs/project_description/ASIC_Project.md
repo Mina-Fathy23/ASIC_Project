@@ -58,6 +58,7 @@ The physical link (tx_link_out[14:0] / rx_link_in[14:0]) operates as a continuou
 - Tx_busy is asserted whenever the TX is transmitting.
 
 ![Transmitter FSM Diagram](./Tx_Fsm_diagram.jpg)
+
 *Figure 2 - Transmitter FSM Diagram*
 
 ## b) Receiver + Header Decoder + Syndrome Checker:
