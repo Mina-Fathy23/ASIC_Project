@@ -40,7 +40,7 @@ module hamming_transmitter (
     end
 
     //output logic
-    assign Tx_link_out = (cs == WORD_0) ? {HEADER_DATA, Hamming_parity_generator(Tx_data)} : 
+    assign Tx_link_out = (cs == WORD_0) ? {HEADER_DATA, Hamming_parity_generator(HEADER_DATA)} : 
                          (cs == WORD_1) ? {Tx_data, Hamming_parity_generator(Tx_data)} : 15'b0;
 
     assign Tx_busy = (cs != IDLE);
