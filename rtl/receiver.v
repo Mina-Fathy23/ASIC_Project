@@ -2,9 +2,9 @@ module hamming_receiver (
     input clk,
     input rst_n,
     input [14:0] Rx_link_in,
-    output [10:0] Rx_data,
-    output RX_error,
-    output Rx_valid
+    output reg[10:0] Rx_data,
+    output reg RX_error,
+    output reg Rx_valid
 );
 
     function Hamming_parity_checker;
@@ -27,6 +27,7 @@ module hamming_receiver (
     parameter IDLE = 2'b00, WORD_0 = 2'b01, WORD_1 = 2'b10;
     parameter HEADER_DATA = 11'h7EB;
     reg [1:0] cs, ns;
+    reg [10:0] data_reg;
 
     // State transition logic
     always @(posedge clk or negedge rst_n) begin
@@ -40,15 +41,43 @@ module hamming_receiver (
     always @(*) begin
         case (cs)
             IDLE: ns    = (Rx_link_in[14:4] == HEADER_DATA) ? WORD_0 : IDLE;
-            WORD_0: ns  = (Hamming_parity_checker(Rx_link_in)) ? WORD_1 : IDLE;
-            WORD_1: ns  = IDLE;
+            WORD_0: ns  = IDLE;
             default: ns = IDLE;
         endcase
     end
 
     //output logic
-    assign Rx_valid = (cs != IDLE) && Hamming_parity_checker(Rx_link_in);
-    assign RX_error = !(Rx_valid);
-    assign Rx_data = (cs == WORD_1 && Rx_valid) ? Rx_link_in[14:4]: 11'b0;
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            Rx_data  <= 11'b0;
+            RX_error <= 1'b0;
+            Rx_valid <= 1'b0;
+        end
+        else begin
+            RX_error <= 1'b0;
+            Rx_valid <= 1'b0;
+
+            case (cs)
+                IDLE: begin
+                    if (Rx_link_in[14:4] == HEADER_DATA) begin
+                        if (Hamming_parity_checker(Rx_link_in))
+                            Rx_valid <= 1'b1;
+                        else
+                            RX_error <= 1'b1;
+                    end
+                end
+
+                WORD_0: begin
+                    if (Hamming_parity_checker(Rx_link_in)) begin
+                        Rx_data <= Rx_link_in[14:4];
+                        Rx_valid <= 1'b1;
+                    end
+                    else begin
+                        RX_error <= 1'b1;
+                    end
+                end
+            endcase
+        end
+    end
 
 endmodule
