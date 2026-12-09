@@ -9,9 +9,10 @@ module hamming_receiver (
 
     function Hamming_parity_checker;
         input [14:0] rx_data;
-        static reg [3:0] parity = 4'b0000;
-        static reg [10:0] data = rx_data[14:4];
+         reg [3:0] parity ;
+         reg [10:0] data ;
         begin
+           data = rx_data[14:4];
             parity[3] = data[0] ^ data[1] ^ data[2] ^ data[4] ^ data[6] ^ data[7] ^ data[10];
             parity[2] = data[2] ^ data[3] ^ data[4] ^ data[5] ^ data[7] ^ data[9] ^ data[10];
             parity[1] = data[1] ^ data[2] ^ data[3] ^ data[4] ^ data[6] ^ data[8] ^ data[9];
@@ -40,7 +41,9 @@ module hamming_receiver (
     //Next state logic
     always @(*) begin
         case (cs)
-            IDLE: ns    = (Rx_link_in[14:4] == HEADER_DATA) ? WORD_0 : IDLE;
+            IDLE: ns = ((Rx_link_in[14:4] == HEADER_DATA) &&
+                      Hamming_parity_checker(Rx_link_in))
+                     ? WORD_0 : IDLE;
             WORD_0: ns  = IDLE;
             default: ns = IDLE;
         endcase
@@ -59,8 +62,9 @@ module hamming_receiver (
 
             case (cs)
                 IDLE: begin
-                    if (Rx_link_in[14:4] == HEADER_DATA) begin
-                        if (Hamming_parity_checker(Rx_link_in))
+                     if (Rx_link_in != 15'b0) begin
+                    if ((Rx_link_in[14:4] == HEADER_DATA) &&
+                        Hamming_parity_checker(Rx_link_in))
                             Rx_valid <= 1'b1;
                         else
                             RX_error <= 1'b1;
@@ -74,6 +78,7 @@ module hamming_receiver (
                     end
                     else begin
                         RX_error <= 1'b1;
+                         Rx_data <= 11'b0;
                     end
                 end
             endcase
