@@ -3,7 +3,7 @@
 Report : qor
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Mon Nov 12 05:21:55 2018
+Date   : Mon Nov 12 08:17:47 2018
 ****************************************
 
 
@@ -15,9 +15,9 @@ Date   : Mon Nov 12 05:21:55 2018
   Critical Path Clk Period:      4.00
   Total Negative Slack:          0.00
   No. of Violating Paths:        0.00
-  Worst Hold Violation:         -0.26
-  Total Hold Violation:         -3.84
-  No. of Hold Violations:       16.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
   -----------------------------------
 
 
@@ -58,11 +58,11 @@ Date   : Mon Nov 12 05:21:55 2018
 
   Compile CPU Statistics
   -----------------------------------------
-  Resource Sharing:                    0.12
-  Logic Optimization:                  0.31
-  Mapping Optimization:                0.36
+  Resource Sharing:                    0.06
+  Logic Optimization:                  0.15
+  Mapping Optimization:                0.17
   -----------------------------------------
-  Overall Compile Time:                2.76
-  Overall Compile Wall Clock Time:     3.62
+  Overall Compile Time:                2.07
+  Overall Compile Wall Clock Time:     2.49
 
 1

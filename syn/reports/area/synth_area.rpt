@@ -3,9 +3,10 @@
 Report : area
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Mon Nov 12 05:21:38 2018
+Date   : Mon Nov 12 08:17:47 2018
 ****************************************
 
+Information: Updating design information... (UID-85)
 Library(s) Used:
 
     NangateOpenCellLibrary_ss0p95vn40c (File: /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db)

@@ -1,3 +1,4 @@
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db'
 Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
 Warning: Design has unannotated primary inputs. (PWR-414)
 Warning: Design has unannotated sequential cell outputs. (PWR-415)
@@ -7,7 +8,7 @@ Report : power
         -analysis_effort low
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Mon Nov 12 06:04:57 2018
+Date   : Mon Nov 12 08:17:47 2018
 ****************************************
 
 
@@ -33,12 +34,12 @@ Power-specific unit information :
     Leakage Power Units = 1nW
 
 
-  Cell Internal Power  =  28.2107 uW   (73%)
-  Net Switching Power  =  10.3771 uW   (27%)
+  Cell Internal Power  =  28.2566 uW   (73%)
+  Net Switching Power  =  10.5083 uW   (27%)
                          ---------
-Total Dynamic Power    =  38.5878 uW  (100%)
+Total Dynamic Power    =  38.7649 uW  (100%)
 
-Cell Leakage Power     = 999.3777 nW
+Cell Leakage Power     = 997.1154 nW
 
 
                  Internal         Switching           Leakage            Total
@@ -48,9 +49,9 @@ io_pad             0.0000            0.0000            0.0000            0.0000 
 memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
 black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
 clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
-register          20.4670            1.2042          293.0576           21.9642  (  55.48%)
+register          20.4903            1.2811          293.0023           22.0644  (  55.49%)
 sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
-combinational      7.7438            9.1729          706.3202           17.6230  (  44.52%)
+combinational      7.7663            9.2272          704.1130           17.6976  (  44.51%)
 --------------------------------------------------------------------------------------------------
-Total             28.2107 uW        10.3771 uW       999.3777 nW        39.5872 uW
+Total             28.2566 uW        10.5083 uW       997.1154 nW        39.7620 uW
 1
