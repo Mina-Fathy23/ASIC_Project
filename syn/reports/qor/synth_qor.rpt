@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : qor
+Design : hamming_transeiver
+Version: G-2012.06-SP2
+Date   : Mon Nov 12 05:21:55 2018
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:              12.00
+  Critical Path Length:          0.69
+  Critical Path Slack:           0.92
+  Critical Path Clk Period:      4.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:         -0.26
+  Total Hold Violation:         -3.84
+  No. of Hold Violations:       16.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          2
+  Hierarchical Port Count:         60
+  Leaf Cell Count:                126
+  Buf/Inv Cell Count:              24
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:       110
+  Sequential Cell Count:           16
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      128.477999
+  Noncombinational Area:    85.120003
+  Buf/Inv Area:             12.768000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:               213.598002
+  Design Area:             213.598002
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           153
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: localhost.localdomain
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.12
+  Logic Optimization:                  0.31
+  Mapping Optimization:                0.36
+  -----------------------------------------
+  Overall Compile Time:                2.76
+  Overall Compile Wall Clock Time:     3.62
+
+1

@@ -1,0 +1,23 @@
+ 
+****************************************
+Report : cell
+Design : hamming_transeiver
+Version: G-2012.06-SP2
+Date   : Mon Nov 12 05:21:55 2018
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+receiver                  hamming_receiver                149.226002
+                                                                    h, n
+transmitter               hamming_transmitter             64.372000 h, n
+--------------------------------------------------------------------------------
+Total 2 cells                                             213.598002
+1
