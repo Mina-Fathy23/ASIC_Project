@@ -43,7 +43,7 @@ The physical link (tx_link_out[14:0] / rx_link_in[14:0]) operates as a continuou
 
 ## 3. System Block Diagram and Module Hierarchy:
 
-![System Block Diagram and Module Hierarchy](./System_Block_Diagram_and_Module_Hierarchy.jpg)
+![System Block Diagram and Module Hierarchy](../figures/System_Block_Diagram_and_Module_Hierarchy.jpg)
 
 *Figure 1 – Transceiver Block Diagram*
 
@@ -57,7 +57,7 @@ The physical link (tx_link_out[14:0] / rx_link_in[14:0]) operates as a continuou
 
 - Tx_busy is asserted whenever the TX is transmitting.
 
-![Transmitter FSM Diagram](./Tx_Fsm_diagram.jpg)
+![Transmitter FSM Diagram](../figures/Tx_Fsm_diagram.jpg)
 
 *Figure 2 - Transmitter FSM Diagram*
 
@@ -72,7 +72,7 @@ The physical link (tx_link_out[14:0] / rx_link_in[14:0]) operates as a continuou
 
 - After receiving the data bits, the RX returns to monitoring the next packet.
 
-![Receiver FSM Diagram](./Rx_FSM_Diagram.png)
+![Receiver FSM Diagram](../figures/Rx_FSM_Diagram.png)
 
 *Figure 3 - Receiver FSM Diagram*
 
