@@ -1,14 +1,19 @@
 ###################################################################
 
-# Created by write_sdc on Mon Nov 12 05:23:29 2018
+# Created by write_sdc on Tue Oct 16 08:51:31 2018
 
 ###################################################################
 set sdc_version 1.9
 
 set_units -time ns -resistance MOhm -capacitance fF -voltage V -current mA
+set_operating_conditions -max worst_low -max_library                           \
+NangateOpenCellLibrary_ss0p95vn40c\
+                         -min fast -min_library                                \
+NangateOpenCellLibrary_ff1p25v0c
 set_max_area 0
 create_clock [get_ports clk]  -period 4  -waveform {0 2}
-set_clock_uncertainty 0.35  [get_clocks clk]
+set_clock_uncertainty -setup 0.35  [get_clocks clk]
+set_clock_uncertainty -hold 0.02  [get_clocks clk]
 set_input_delay -clock clk  -max 2  [get_ports rst_n]
 set_input_delay -clock clk  -max 2  [get_ports Tx_start]
 set_input_delay -clock clk  -max 2  [get_ports {Tx_data[10]}]
