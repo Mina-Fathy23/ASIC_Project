@@ -59,6 +59,8 @@ module hamming_receiver (
         else begin
             RX_error <= 1'b0;
             Rx_valid <= 1'b0;
+            Rx_data  <= 11'b0;
+
 
             case (cs)
                 IDLE: begin
@@ -78,7 +80,6 @@ module hamming_receiver (
                     end
                     else begin
                         RX_error <= 1'b1;
-                         Rx_data <= 11'b0;
                     end
                 end
             endcase
