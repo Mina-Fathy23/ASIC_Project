@@ -39,10 +39,34 @@ module hamming_transmitter (
         endcase
     end
 
-    //output logic
-    assign Tx_link_out = (cs == WORD_0) ? {HEADER_DATA, Hamming_parity_generator(HEADER_DATA)} : 
-                         (cs == WORD_1) ? {Tx_data, Hamming_parity_generator(Tx_data)} : 15'b0;
+   // Output logic
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            Tx_link_out <= 15'b0;
+            Tx_busy     <= 1'b0;
+        end
+        else begin
+            case (cs)
+                WORD_0: begin
+                    Tx_link_out <= {HEADER_DATA, Hamming_parity_generator(HEADER_DATA)};
+                    Tx_busy     <= 1'b1;
+                end
 
-    assign Tx_busy = (cs != IDLE);
-    
+                WORD_1: begin
+                    Tx_link_out <= {Tx_data, Hamming_parity_generator(Tx_data)};
+                    Tx_busy     <= 1'b1;
+                end
+
+                IDLE: begin
+                    Tx_link_out <= 15'b0;
+                    Tx_busy     <= 1'b0;
+                end
+
+                default: begin
+                    Tx_link_out <= 15'b0;
+                    Tx_busy     <= 1'b0;
+                end
+            endcase
+        end
+    end
 endmodule
