@@ -3,7 +3,7 @@
 Report : cell
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Mon Nov 12 08:17:47 2018
+Date   : Sat Dec 29 13:39:04 2018
 ****************************************
 
 Attributes:
@@ -15,9 +15,9 @@ Attributes:
 
 Cell                      Reference       Library             Area  Attributes
 --------------------------------------------------------------------------------
-receiver                  hamming_receiver                149.226002
+receiver                  hamming_receiver                141.512001
                                                                     h, n
-transmitter               hamming_transmitter             64.372000 h, n
+transmitter               hamming_transmitter             64.638000 h, n
 --------------------------------------------------------------------------------
-Total 2 cells                                             213.598002
+Total 2 cells                                             206.150001
 1

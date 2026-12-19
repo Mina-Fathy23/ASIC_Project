@@ -15,15 +15,15 @@ set target_library [list $SSDB $TTDB $FFDB]
 set link_library [list * $SSDB $TTDB $FFDB]
 
 
-sh rm -rf work
-sh rm -rf report
-sh rm -rf output
+sh rm -rf syn/work
+sh rm -rf syn/report
+sh rm -rf syn/netlist
 sh mkdir -p syn/work
 sh mkdir -p syn/report/area
 sh mkdir -p syn/report/qor
 sh mkdir -p syn/report/power
 sh mkdir -p syn/report/timing
-sh mkdir -p syn/output
+sh mkdir -p syn/netlist
 
 define_design_lib work -path ./syn/work
 
@@ -72,12 +72,12 @@ report_timing -max_paths 10 > ./syn/report/timing/synth_timing.rpt
 report_timing -delay_type min > ./syn/report/timing/synth_timing_hold.rpt
 report_power > ./syn/report/power/synth_power.rpt
 
-write_sdc syn/output/${design}.sdc
+write_sdc syn/netlist/${design}.sdc
 define_name_rules no_case -case_insensitive
 change_names -rule no_case -hierarchy
 change_names -rule verilog -hierarchy
 set verilogout_no_tri true
 set verilogout_equation false
-write -hierarchy -format verilog -output syn/output/${design}.v
-write -f ddc -hierarchy -output syn/output/${design}.ddc
-write_sdf syn/output/${design}.sdf
+write -hierarchy -format verilog -output syn/netlist/${design}.v
+write -f ddc -hierarchy -output syn/netlist/${design}.ddc
+write_sdf syn/netlist/${design}.sdf

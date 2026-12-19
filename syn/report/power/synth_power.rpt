@@ -8,7 +8,7 @@ Report : power
         -analysis_effort low
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Mon Nov 12 08:17:47 2018
+Date   : Sat Dec 29 13:39:04 2018
 ****************************************
 
 
@@ -34,12 +34,12 @@ Power-specific unit information :
     Leakage Power Units = 1nW
 
 
-  Cell Internal Power  =  28.2566 uW   (73%)
-  Net Switching Power  =  10.5083 uW   (27%)
+  Cell Internal Power  =  30.9609 uW   (76%)
+  Net Switching Power  =   9.6934 uW   (24%)
                          ---------
-Total Dynamic Power    =  38.7649 uW  (100%)
+Total Dynamic Power    =  40.6543 uW  (100%)
 
-Cell Leakage Power     = 997.1154 nW
+Cell Leakage Power     = 975.7464 nW
 
 
                  Internal         Switching           Leakage            Total
@@ -49,9 +49,9 @@ io_pad             0.0000            0.0000            0.0000            0.0000 
 memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
 black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
 clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
-register          20.4903            1.2811          293.0023           22.0644  (  55.49%)
+register          23.4958            0.5332          289.0120           24.3180  (  58.41%)
 sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
-combinational      7.7663            9.2272          704.1130           17.6976  (  44.51%)
+combinational      7.4651            9.1602          686.7344           17.3120  (  41.59%)
 --------------------------------------------------------------------------------------------------
-Total             28.2566 uW        10.5083 uW       997.1154 nW        39.7620 uW
+Total             30.9609 uW         9.6934 uW       975.7464 nW        41.6300 uW
 1

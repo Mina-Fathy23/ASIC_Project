@@ -194,8 +194,6 @@ module tb_hamming_project;
 
             @(posedge clk);
             #1;
-$display("HEADER: time=%0t rst_n=%b Rx_link_in=%h Rx_data=%h RX_error=%b Rx_valid=%b",
-         $time, rst_n, rx_link_in, rx_data, RX_error, Rx_valid);
 
             checks = checks + 2;
 
@@ -233,8 +231,7 @@ $display("HEADER: time=%0t rst_n=%b Rx_link_in=%h Rx_data=%h RX_error=%b Rx_vali
 
             @(posedge clk);
             #1;
-$display("PAYLOAD: time=%0t rst_n=%b Rx_link_in=%h Rx_data=%h RX_error=%b Rx_valid=%b",
-         $time, rst_n, rx_link_in, rx_data, RX_error, Rx_valid);
+
             if (expect_header_ok && expect_payload_ok) begin
 
                 checks = checks + 3;
@@ -553,56 +550,46 @@ $display("PAYLOAD: time=%0t rst_n=%b Rx_link_in=%h Rx_data=%h RX_error=%b Rx_val
 
         // 9. Reset during TX
 
-      // 9. Reset during transmission
+        $display("\n 9 Reset during transmission");
 
-$display("\n 9 Reset during transmission - GLS DEBUG");
+        reset_dut;
 
-reset_dut;
+        @(negedge clk);
 
-@(negedge clk);
+        tx_data = 11'h456;
+        tx_start = 1'b1;
 
-tx_data  = 11'h456;
-tx_start = 1'b1;
+        @(posedge clk);
+        #1;
 
-@(posedge clk);
-#1;
+        checks = checks + 1;
 
-$display("Before reset: busy=%b output=%h",
-         tx_busy, tx_link_out);
+        if (tx_busy !== 1'b1) begin
+            errors = errors + 1;
+            $display("ERROR: TX did not start");
+        end
 
-@(negedge clk);
+        @(negedge clk);
 
-tx_start = 1'b0;
-rst_n = 1'b0;
+        rst_n = 1'b0;
+        tx_start = 1'b0;
 
-// Check asynchronous reset while clock is LOW
-#2;
+        @(posedge clk);
+        #1;
 
-$display("After reset:");
-$display("rst_n = %b", rst_n);
-$display("clk = %b", clk);
-$display("cs_1_ = %b", tx_dut.cs_1_);
-$display("n2 = %b", tx_dut.n2);
-$display("n34 = %b", tx_dut.n34);
-$display("TX busy = %b", tx_busy);
-$display("TX output = %h", tx_link_out);
+        checks = checks + 2;
 
-checks = checks + 2;
+        if (tx_busy !== 1'b0) begin
+            errors = errors + 1;
+            $display("ERROR: TX busy not cleared by reset");
+        end
 
-if (tx_busy !== 1'b0) begin
-    errors = errors + 1;
-    $display("ERROR: TX busy not cleared by asynchronous reset");
-end
+        if (tx_link_out !== 15'h0000) begin
+            errors = errors + 1;
+            $display("ERROR: TX output not cleared by reset");
+        end
 
-if (tx_link_out !== 15'h0000) begin
-    errors = errors + 1;
-    $display("ERROR: TX output not cleared by asynchronous reset");
-end
-
-repeat (2) @(posedge clk);
-
-@(negedge clk);
-rst_n = 1'b1;
+        rst_n = 1'b1;
 
 
         // 10. Top-level test
