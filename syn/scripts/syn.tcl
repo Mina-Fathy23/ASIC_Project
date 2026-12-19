@@ -18,11 +18,14 @@ set link_library [list * $SSDB $TTDB $FFDB]
 sh rm -rf work
 sh rm -rf report
 sh rm -rf output
-sh mkdir -p work
-sh mkdir -p report
-sh mkdir -p output
+sh mkdir -p syn/work
+sh mkdir -p syn/report/area
+sh mkdir -p syn/report/qor
+sh mkdir -p syn/report/power
+sh mkdir -p syn/report/timing
+sh mkdir -p syn/output
 
-define_design_lib work -path ./work
+define_design_lib work -path ./syn/work
 
 analyze -library work -format verilog ./rtl/${design}.v
 analyze -library work -format verilog ./rtl/transmitter.v
@@ -41,7 +44,7 @@ check_design
 #set_clock_uncertainty -hold 0.02 [get_clocks]
 #set_max_area 0
 
-source ./scripts/cons.tcl
+source ./syn/scripts/cons.tcl
 
 #reports
 report_clock
@@ -61,20 +64,20 @@ compile -map_effort medium
 
 
 #reports
-report_area > ./report/synth_area.rpt
-report_cell > ./report/synth_cells.rpt
-report_qor > ./report/synth_qor.rpt
-report_resources > ./report/synth_resources.rpt
-report_timing -max_paths 10 > ./report/synth_timing.rpt
-report_timing -delay_type min > ./report/synth_timing_hold.rpt
-report_power > ./report/synth_power.rpt
+report_area > ./syn/report/area/synth_area.rpt
+report_cell > ./syn/report/area/synth_cells.rpt
+report_qor > ./syn/report/qor/synth_qor.rpt
+report_resources > ./syn/report/area/synth_resources.rpt
+report_timing -max_paths 10 > ./syn/report/timing/synth_timing.rpt
+report_timing -delay_type min > ./syn/report/timing/synth_timing_hold.rpt
+report_power > ./syn/report/power/synth_power.rpt
 
-write_sdc output/${design}.sdc
+write_sdc syn/output/${design}.sdc
 define_name_rules no_case -case_insensitive
 change_names -rule no_case -hierarchy
 change_names -rule verilog -hierarchy
 set verilogout_no_tri true
 set verilogout_equation false
-write -hierarchy -format verilog -output output/${design}.v
-write -f ddc -hierarchy -output output/${design}.ddc
-write_sdf output/${design}.sdf
+write -hierarchy -format verilog -output syn/output/${design}.v
+write -f ddc -hierarchy -output syn/output/${design}.ddc
+write_sdf syn/output/${design}.sdf
