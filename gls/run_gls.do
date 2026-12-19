@@ -4,6 +4,7 @@ onerror {resume}
 set project_dir "C:/Users/$::env(USERNAME)/Desktop/ASIC_Project/gls"
 cd $project_dir
 
+
 if {[file exists /gls/work]} { file delete -force gls/work }
 vlib gls/work
 
