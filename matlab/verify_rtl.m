@@ -14,6 +14,7 @@ stim_file   = 'vectors/stimulus/packets.txt';
 exp_file    = 'vectors/expected/expected.txt';
 rtl_file    = 'vectors/rtl_output/rtl_output.txt';
 report_file = 'matlab/results/verification_report.txt';
+if exist(report_file, 'file'), delete(report_file); end   % never keep an old result
 
 %% 1. Build the test packets: data, header error, payload error
 % Each row of err1 flips 1 bit, each row of err2 flips 2 bits
