@@ -1,0 +1,25 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/hamming_transeiver
+Implementation : i:/WORK/hamming_transeiver
+Version        : G-2012.06-SP2
+Date           : Wed Sep 19 16:08:28 2018
+**************************************************
+
+Reference Design:      r:/WORK/hamming_transeiver
+Implementation Design: i:/WORK/hamming_transeiver
+Verification
+   Status:             SUCCEEDED
+   Passing Points:     30
+   Failing Points:     0
+   Aborted Points:     0
+   Unverified Points:  0
+Diagnosis
+   Status:             Not Run
+   Error Candidates:   0
+User Defined Setup
+   Equivalences:       0
+   Compare Points:     0
+   Constants:          0
+1
