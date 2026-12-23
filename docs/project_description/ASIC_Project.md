@@ -88,7 +88,7 @@ The physical link (tx_link_out[14:0] / rx_link_in[14:0]) operates as a continuou
 
 - Hint: use MATLAB's encode(msg, 15, 11, 'hamming') function and note that it places parity bits in a different bit position than our {data[10:0], parity[3:0]} RTL specification. Before running automated vector comparisons, inspect a known codeword in MATLAB to verify the bit ordering and parity equations used by the reference model.
 
-## Part II: RTL Coding (8 Marks)
+## Part II: RTL Coding (7 Marks)
 
 - Write RTL code for the TX, RX, and transceiver top level shown in Figure 1.
 
@@ -119,9 +119,15 @@ The physical link (tx_link_out[14:0] / rx_link_in[14:0]) operates as a continuou
 
 - Deliverables: TCL scripts, timing reports, area and power reports, schematics, simulation waveforms, Formal Verification results, …
 
-## Part IV: Placement and Routing (6 Marks)
+## Part IV: Placement and Routing (7 Marks)
 
-- To be updated.
+- Run physical design on the synthesized netlist while trying to minimize area 
+and maximize utilization.
+
+- Run Post layout verification on the final layout (DRC, LVS, timing analysis at 
+different corners, RC extraction, …) 
+
+- Deliverables: TCL scripts, resulting layout, verification results (DRC, LVS, …), timing analysis results, RC extraction SPEF file, area, utilization, … 
 
 ## Bonus (2 Marks)
 
