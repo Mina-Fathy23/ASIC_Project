@@ -1,0 +1,361 @@
+Reading /usr/MentorGraphics/modelsim6/modeltech/tcl/vsim/pref.tcl 
+
+# 6.5f
+
+# do run_gls.do 
+# /home/ahesham/Desktop/mina_asic/gls
+# Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+# -- Compiling module AND2_X1
+# -- Compiling module AND2_X2
+# -- Compiling module AND2_X4
+# -- Compiling module AND3_X1
+# -- Compiling module AND3_X2
+# -- Compiling module AND3_X4
+# -- Compiling module AND4_X1
+# -- Compiling module AND4_X2
+# -- Compiling module AND4_X4
+# -- Compiling module ANTENNA_X1
+# -- Compiling module AOI211_X1
+# -- Compiling module AOI211_X2
+# -- Compiling module AOI211_X4
+# -- Compiling module AOI21_X1
+# -- Compiling module AOI21_X2
+# -- Compiling module AOI21_X4
+# -- Compiling module AOI221_X1
+# -- Compiling module AOI221_X2
+# -- Compiling module AOI221_X4
+# -- Compiling module AOI222_X1
+# -- Compiling module AOI222_X2
+# -- Compiling module AOI222_X4
+# -- Compiling module AOI22_X1
+# -- Compiling module AOI22_X2
+# -- Compiling module AOI22_X4
+# -- Compiling module BUF_X1
+# -- Compiling module BUF_X16
+# -- Compiling module BUF_X2
+# -- Compiling module BUF_X32
+# -- Compiling module BUF_X4
+# -- Compiling module BUF_X8
+# -- Compiling module CLKBUF_X1
+# -- Compiling module CLKBUF_X2
+# -- Compiling module CLKBUF_X3
+# -- Compiling UDP seq_CLKGATETST_X1
+# -- Compiling module CLKGATETST_X1
+# -- Compiling UDP seq_CLKGATETST_X2
+# -- Compiling module CLKGATETST_X2
+# -- Compiling UDP seq_CLKGATETST_X4
+# -- Compiling module CLKGATETST_X4
+# -- Compiling UDP seq_CLKGATETST_X8
+# -- Compiling module CLKGATETST_X8
+# -- Compiling UDP seq_CLKGATE_X1
+# -- Compiling module CLKGATE_X1
+# -- Compiling UDP seq_CLKGATE_X2
+# -- Compiling module CLKGATE_X2
+# -- Compiling UDP seq_CLKGATE_X4
+# -- Compiling module CLKGATE_X4
+# -- Compiling UDP seq_CLKGATE_X8
+# -- Compiling module CLKGATE_X8
+# -- Compiling UDP seq_DFFRS_X1
+# -- Compiling module DFFRS_X1
+# ** Error: NangateOpenCellLibrary.v(1477): Undefined variable: RN_AND_SN.
+# -- Compiling UDP seq_DFFRS_X2
+# -- Compiling module DFFRS_X2
+# ** Error: NangateOpenCellLibrary.v(1631): Undefined variable: RN_AND_SN.
+# -- Compiling UDP seq_DFFR_X1
+# -- Compiling module DFFR_X1
+# -- Compiling UDP seq_DFFR_X2
+# -- Compiling module DFFR_X2
+# -- Compiling UDP seq_DFFS_X1
+# -- Compiling module DFFS_X1
+# -- Compiling UDP seq_DFFS_X2
+# -- Compiling module DFFS_X2
+# -- Compiling UDP seq_DFF_X1
+# -- Compiling module DFF_X1
+# -- Compiling UDP seq_DFF_X2
+# -- Compiling module DFF_X2
+# -- Compiling UDP seq_DLH_X1
+# -- Compiling module DLH_X1
+# -- Compiling UDP seq_DLH_X2
+# -- Compiling module DLH_X2
+# -- Compiling UDP seq_DLL_X1
+# -- Compiling module DLL_X1
+# -- Compiling UDP seq_DLL_X2
+# -- Compiling module DLL_X2
+# -- Compiling module FA_X1
+# -- Compiling module FILLCELL_X1
+# -- Compiling module FILLCELL_X2
+# -- Compiling module FILLCELL_X4
+# -- Compiling module FILLCELL_X8
+# -- Compiling module FILLCELL_X16
+# -- Compiling module FILLCELL_X32
+# -- Compiling module HA_X1
+# -- Compiling module INV_X1
+# -- Compiling module INV_X16
+# -- Compiling module INV_X2
+# -- Compiling module INV_X32
+# -- Compiling module INV_X4
+# -- Compiling module INV_X8
+# -- Compiling module LOGIC0_X1
+# -- Compiling module LOGIC1_X1
+# -- Compiling module MUX2_X1
+# -- Compiling module MUX2_X2
+# -- Compiling module NAND2_X1
+# -- Compiling module NAND2_X2
+# -- Compiling module NAND2_X4
+# -- Compiling module NAND3_X1
+# -- Compiling module NAND3_X2
+# -- Compiling module NAND3_X4
+# -- Compiling module NAND4_X1
+# -- Compiling module NAND4_X2
+# -- Compiling module NAND4_X4
+# -- Compiling module NOR2_X1
+# -- Compiling module NOR2_X2
+# -- Compiling module NOR2_X4
+# -- Compiling module NOR3_X1
+# -- Compiling module NOR3_X2
+# -- Compiling module NOR3_X4
+# -- Compiling module NOR4_X1
+# -- Compiling module NOR4_X2
+# -- Compiling module NOR4_X4
+# -- Compiling module OAI211_X1
+# -- Compiling module OAI211_X2
+# -- Compiling module OAI211_X4
+# -- Compiling module OAI21_X1
+# -- Compiling module OAI21_X2
+# -- Compiling module OAI21_X4
+# -- Compiling module OAI221_X1
+# -- Compiling module OAI221_X2
+# -- Compiling module OAI221_X4
+# -- Compiling module OAI222_X1
+# -- Compiling module OAI222_X2
+# -- Compiling module OAI222_X4
+# -- Compiling module OAI22_X1
+# -- Compiling module OAI22_X2
+# -- Compiling module OAI22_X4
+# -- Compiling module OAI33_X1
+# -- Compiling module OR2_X1
+# -- Compiling module OR2_X2
+# -- Compiling module OR2_X4
+# -- Compiling module OR3_X1
+# -- Compiling module OR3_X2
+# -- Compiling module OR3_X4
+# -- Compiling module OR4_X1
+# -- Compiling module OR4_X2
+# -- Compiling module OR4_X4
+# -- Compiling UDP seq_SDFFRS_X1
+# -- Compiling module SDFFRS_X1
+# ** Error: NangateOpenCellLibrary.v(3979): Undefined variable: RN_AND_NEG_SE_AND_SN.
+# ** Error: NangateOpenCellLibrary.v(3981): Undefined variable: RN_AND_SE_AND_SN.
+# ** Error: NangateOpenCellLibrary.v(3983): Undefined variable: RN_AND_SN.
+# -- Compiling UDP seq_SDFFRS_X2
+# -- Compiling module SDFFRS_X2
+# ** Error: NangateOpenCellLibrary.v(4251): Undefined variable: RN_AND_NEG_SE_AND_SN.
+# ** Error: NangateOpenCellLibrary.v(4253): Undefined variable: RN_AND_SE_AND_SN.
+# ** Error: NangateOpenCellLibrary.v(4255): Undefined variable: RN_AND_SN.
+# -- Compiling UDP seq_SDFFR_X1
+# -- Compiling module SDFFR_X1
+# ** Error: NangateOpenCellLibrary.v(4424): Undefined variable: RN_AND_NEG_SE.
+# ** Error: NangateOpenCellLibrary.v(4426): Undefined variable: RN_AND_SE.
+# -- Compiling UDP seq_SDFFR_X2
+# -- Compiling module SDFFR_X2
+# ** Error: NangateOpenCellLibrary.v(4594): Undefined variable: RN_AND_NEG_SE.
+# ** Error: NangateOpenCellLibrary.v(4596): Undefined variable: RN_AND_SE.
+# -- Compiling UDP seq_SDFFS_X1
+# -- Compiling module SDFFS_X1
+# ** Error: NangateOpenCellLibrary.v(4762): Undefined variable: NEG_SE_AND_SN.
+# ** Error: NangateOpenCellLibrary.v(4764): Undefined variable: SE_AND_SN.
+# -- Compiling UDP seq_SDFFS_X2
+# -- Compiling module SDFFS_X2
+# ** Error: NangateOpenCellLibrary.v(4932): Undefined variable: NEG_SE_AND_SN.
+# ** Error: NangateOpenCellLibrary.v(4934): Undefined variable: SE_AND_SN.
+# -- Compiling UDP seq_SDFF_X1
+# -- Compiling module SDFF_X1
+# ** Error: NangateOpenCellLibrary.v(5037): Undefined variable: NEG_SE.
+# -- Compiling UDP seq_SDFF_X2
+# -- Compiling module SDFF_X2
+# ** Error: NangateOpenCellLibrary.v(5141): Undefined variable: NEG_SE.
+# -- Compiling module TBUF_X1
+# -- Compiling module TBUF_X16
+# -- Compiling module TBUF_X2
+# -- Compiling module TBUF_X4
+# -- Compiling module TBUF_X8
+# -- Compiling module TINV_X1
+# -- Compiling UDP seq_TLAT_X1
+# -- Compiling module TLAT_X1
+# -- Compiling module XNOR2_X1
+# -- Compiling module XNOR2_X2
+# -- Compiling module XOR2_X1
+# -- Compiling module XOR2_X2
+# ** Error: /usr/MentorGraphics/modelsim6/modeltech/linux_x86_64/vlog failed.
+# Executing ONERROR command at macro ./run_gls.do line 14
+# Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+# -- Compiling module hamming_transmitter
+# -- Compiling module hamming_receiver
+# -- Compiling module hamming_transeiver
+# 
+# Top level modules:
+# 	hamming_transeiver
+# Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+# -- Compiling module tb_hamming_project
+# 
+# Top level modules:
+# 	tb_hamming_project
+# vsim -voptargs=\"+acc\" -onfinish exit -sdfmax /tb_hamming_project/top_dut=hamming_transeiver.sdf work.tb_hamming_project 
+# ** Note: (vsim-3812) Design is being optimized...
+# //  ModelSim SE-64 6.5f Jun 16 2010 Linux 2.6.32-431.29.2.el6.x86_64
+# //
+# //  Copyright 1991-2010 Mentor Graphics Corporation
+# //              All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND 
+# //  PROPRIETARY INFORMATION WHICH IS THE PROPERTY
+# //  OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+# //  AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.tb_hamming_project(fast)
+# Loading work.hamming_transmitter(fast)
+# Loading work.DFFR_X1(fast)
+# Loading work.XOR2_X1(fast)
+# Loading work.OAI21_X1(fast)
+# Loading work.NOR2_X1(fast)
+# Loading work.INV_X1(fast)
+# Loading work.XNOR2_X1(fast)
+# Loading work.NAND2_X1(fast)
+# Loading work.AND2_X1(fast)
+# Loading work.hamming_receiver(fast)
+# Loading work.NAND4_X1(fast)
+# Loading work.OR4_X1(fast)
+# Loading work.OR3_X1(fast)
+# Loading work.NOR3_X1(fast)
+# Loading work.NOR4_X1(fast)
+# Loading work.NAND3_X1(fast)
+# Loading work.OAI211_X1(fast)
+# Loading work.hamming_transeiver(fast)
+# Loading instances from hamming_transeiver.sdf
+# ** Warning: (vsim-3017) hamming_transeiver.v(12): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/tx_dut/cs_reg_0_
+# ** Warning: (vsim-3722) hamming_transeiver.v(12): [TFMPC] - Missing connection for port 'Q'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(79): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/RX_error_reg
+# ** Warning: (vsim-3722) hamming_transeiver.v(79): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(80): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_10_
+# ** Warning: (vsim-3722) hamming_transeiver.v(80): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(81): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_9_
+# ** Warning: (vsim-3722) hamming_transeiver.v(81): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(82): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_8_
+# ** Warning: (vsim-3722) hamming_transeiver.v(82): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(83): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_7_
+# ** Warning: (vsim-3722) hamming_transeiver.v(83): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(84): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_6_
+# ** Warning: (vsim-3722) hamming_transeiver.v(84): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(85): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_5_
+# ** Warning: (vsim-3722) hamming_transeiver.v(85): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(86): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_4_
+# ** Warning: (vsim-3722) hamming_transeiver.v(86): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(87): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_3_
+# ** Warning: (vsim-3722) hamming_transeiver.v(87): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(88): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_2_
+# ** Warning: (vsim-3722) hamming_transeiver.v(88): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(89): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_1_
+# ** Warning: (vsim-3722) hamming_transeiver.v(89): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(90): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_data_reg_0_
+# ** Warning: (vsim-3722) hamming_transeiver.v(90): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(91): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/rx_dut/Rx_valid_reg
+# ** Warning: (vsim-3722) hamming_transeiver.v(91): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(12): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/transmitter/cs_reg_0_
+# ** Warning: (vsim-3722) hamming_transeiver.v(12): [TFMPC] - Missing connection for port 'Q'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(79): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/RX_error_reg
+# ** Warning: (vsim-3722) hamming_transeiver.v(79): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(80): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_10_
+# ** Warning: (vsim-3722) hamming_transeiver.v(80): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(81): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_9_
+# ** Warning: (vsim-3722) hamming_transeiver.v(81): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(82): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_8_
+# ** Warning: (vsim-3722) hamming_transeiver.v(82): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(83): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_7_
+# ** Warning: (vsim-3722) hamming_transeiver.v(83): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(84): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_6_
+# ** Warning: (vsim-3722) hamming_transeiver.v(84): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(85): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_5_
+# ** Warning: (vsim-3722) hamming_transeiver.v(85): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(86): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_4_
+# ** Warning: (vsim-3722) hamming_transeiver.v(86): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(87): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_3_
+# ** Warning: (vsim-3722) hamming_transeiver.v(87): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(88): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_2_
+# ** Warning: (vsim-3722) hamming_transeiver.v(88): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(89): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_1_
+# ** Warning: (vsim-3722) hamming_transeiver.v(89): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(90): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_data_reg_0_
+# ** Warning: (vsim-3722) hamming_transeiver.v(90): [TFMPC] - Missing connection for port 'QN'.
+# ** Warning: (vsim-3017) hamming_transeiver.v(91): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_hamming_project/top_dut/receiver/Rx_valid_reg
+# ** Warning: (vsim-3722) hamming_transeiver.v(91): [TFMPC] - Missing connection for port 'QN'.
+# Loading timing data from hamming_transeiver.sdf
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(967): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(993): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1019): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1045): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1071): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1097): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1123): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1149): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1175): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1201): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1227): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1253): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1279): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1305): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1881): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) hamming_transeiver.sdf(1907): Setting negative specify check constraint (-38 ps) to zero.
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Region: /tb_hamming_project  File: TB.v
+# 
+#  1 TX test - all 2048 data values
+# 
+#  2 RX clean packets
+# 
+#  3 RX test - all 2048 data values
+# 
+#  4 Header single-bit errors
+# 
+#  5 Header double-bit errors
+# 
+#  6 Payload single-bit errors
+# 
+#  7 Payload double-bit errors
+# 
+#  8 RX idle and noise test
+# 
+#  9 Reset during transmission
+# 
+#  10 Top-level test
+# Checks performed: 34381
+# Errors found: 0
+# ** Note: $finish    : TB.v(640)
+#    Time: 200346 ns  Iteration: 0  Instance: /tb_hamming_project
