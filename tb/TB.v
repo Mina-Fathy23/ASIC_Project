@@ -636,7 +636,9 @@ module tb_hamming_project;
         $display("Errors found: %0d", errors);
 
 
-        $stop;
+        //$stop;
+       $finish;
+       
 
     end
 
