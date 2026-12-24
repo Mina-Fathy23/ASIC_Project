@@ -75,13 +75,14 @@ foreach file {
     ./hamming_transeiver.v
     ./hamming_transeiver.sdf
     ./NangateOpenCellLibrary.v
+    ./TB.v
 } {
     if {[file exists $file]} {
         file delete -force $file
         puts "Deleted existing file: $file"
     }
 }
-
+file copy ../tb/TB.v ./TB.v
 file copy ../syn/netlist/hamming_transeiver.v ./hamming_transeiver.v
 file copy ../syn/netlist/hamming_transeiver.sdf ./hamming_transeiver.sdf
 file copy /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Verilog/NangateOpenCellLibrary.v ./NangateOpenCellLibrary.v
