@@ -18,7 +18,7 @@ controlling such use and disclosure.
 
 Build: 2415091
 Hostname: localhost.localdomain (RHEL64)
-Current time: Wed Sep 19 16:08:27 2018
+Current time: Tue Dec  4 05:26:18 2018
 
 Loading db file '/usr/synopsys/Formality/libraries/syn/gtech.db'
 ##NOTE: make sure the network is connected before running formality
@@ -113,7 +113,13 @@ Status:  Datapath qualification complete.
                                          Status
 Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
 ----------------------------------------------------------------------------
-environment         :          2          0          0          0          2
+change_names        :          3          0          0          0          3
+environment         :          3          0          0          0          3
+instance_map        :          2          0          0          0          2
+mark                :          4          0          0          0          4
+reg_constant        :          1          0          0          0          1
+transformation
+   share            :          1          0          0          0          1
 
 SVF files read:
   ../syn/netlist/hamming_transeiver.svf
@@ -208,15 +214,15 @@ analyze_points -failing
 report_status > ./reports/formality_verification_result.rpt
 ########################### Start GUI ############################# 
 #start_gui
+quit
 Information: Defining new variable 'design'. (CMD-041)
 Information: Defining new variable 'SSLIB'. (CMD-041)
 Information: Defining new variable 'successful'. (CMD-041)
 Information: Defining new variable 'hdlin_infer_enumerated_types'. (CMD-041)
-fm_shell (verify)> fm_shell (verify)> source -echo -verbose ./scripts/fm_run.tcl[20G[Kexit
 
-Maximum memory usage for this session: 271348 KB
-CPU usage for this session: 2.2 seconds
-Current time: Wed Sep 19 16:09:12 2018
-Elapsed time: 45 seconds
+Maximum memory usage for this session: 174492 KB
+CPU usage for this session: 2 seconds
+Current time: Tue Dec  4 05:26:19 2018
+Elapsed time: 1 seconds
 
 Thank you for using Formality (R)!

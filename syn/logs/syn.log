@@ -50,6 +50,8 @@ sh mkdir -p syn/report/timing
 sh mkdir -p syn/netlist
 define_design_lib work -path ./syn/work
 1
+set_svf ./syn/netlist/${design}.svf
+1
 analyze -library work -format verilog ./rtl/${design}.v
 Running PRESTO HDLC
 Compiling source file ./rtl/hamming_transeiver.v
@@ -145,7 +147,7 @@ check_design
 ****************************************
 check_design summary:
 Version:     G-2012.06-SP2
-Date:        Wed Sep 19 15:12:49 2018
+Date:        Tue Dec  4 05:26:10 2018
 ****************************************
 
                    Name                                            Total
@@ -176,7 +178,7 @@ Information: Updating graph... (UID-83)
 Report : clocks
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Wed Sep 19 15:12:50 2018
+Date   : Tue Dec  4 05:26:10 2018
 ****************************************
 
 Attributes:
@@ -188,7 +190,7 @@ Attributes:
 
 Clock          Period   Waveform            Attrs     Sources
 --------------------------------------------------------------------------------
-clk              4.00   {0 2}                         {clk}
+clk              2.00   {0 1}                         {clk}
 --------------------------------------------------------------------------------
 1
 check_timing
@@ -229,7 +231,7 @@ report_lib NangateOpenCellLibrary_ss0p95vn40c
 Report : library
 Library: NangateOpenCellLibrary_ss0p95vn40c
 Version: G-2012.06-SP2
-Date   : Wed Sep 19 15:12:50 2018
+Date   : Tue Dec  4 05:26:10 2018
 ****************************************
 
 Library Type            : Technology, PG pin Based
@@ -676,7 +678,7 @@ report_design
 Report : design
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Wed Sep 19 15:12:50 2018
+Date   : Tue Dec  4 05:26:10 2018
 ****************************************
 
 Design allows ideal nets on clock nets.
@@ -807,21 +809,21 @@ Information: Updating design information... (UID-85)
    ELAPSED            WORST NEG TOTAL NEG  DESIGN                            
     TIME      AREA      SLACK     SLACK   RULE COST         ENDPOINT         
   --------- --------- --------- --------- --------- -------------------------
-    0:00:00     270.0      0.00       0.0       0.0                          
-    0:00:00     270.0      0.00       0.0       0.0                          
-    0:00:00     270.0      0.00       0.0       0.0                          
-    0:00:00     270.0      0.00       0.0       0.0                          
-    0:00:00     270.0      0.00       0.0       0.0                          
-    0:00:00     270.0      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
+    0:00:01     248.7      0.00       0.0       0.0                          
+    0:00:01     248.7      0.00       0.0       0.0                          
+    0:00:01     248.7      0.00       0.0       0.0                          
+    0:00:01     248.7      0.00       0.0       0.0                          
+    0:00:01     248.7      0.00       0.0       0.0                          
+    0:00:01     248.7      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
 
 
 
@@ -831,9 +833,9 @@ Information: Updating design information... (UID-85)
    ELAPSED            WORST NEG TOTAL NEG  DESIGN                            
     TIME      AREA      SLACK     SLACK   RULE COST         ENDPOINT         
   --------- --------- --------- --------- --------- -------------------------
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
 
 
   Beginning Area-Recovery Phase  (max_area 0)
@@ -842,32 +844,31 @@ Information: Updating design information... (UID-85)
    ELAPSED            WORST NEG TOTAL NEG  DESIGN                            
     TIME      AREA      SLACK     SLACK   RULE COST         ENDPOINT         
   --------- --------- --------- --------- --------- -------------------------
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.9      0.00       0.0       0.0                          
-    0:00:00     206.4      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
-    0:00:00     205.9      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     207.5      0.00       0.0       0.0                          
+    0:00:01     206.9      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
+    0:00:01     206.7      0.00       0.0       0.0                          
 Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db'
 Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_tt1p1v25c.db'
 Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ff1p25v0c.db'
@@ -905,5 +906,12 @@ write_sdf syn/netlist/${design}.sdf
 Information: Annotated 'cell' delays are assumed to include load delay. (UID-282)
 Information: Writing timing information to file '/home/ahesham/Desktop/mina_asic/syn/netlist/hamming_transeiver.sdf'. (WT-3)
 1
+set_svf -off
 1
-dc_shell> 
+quit
+
+Memory usage for main task 174 Mbytes.
+Memory usage for this session 174 Mbytes.
+CPU usage for this session 5 seconds ( 0.00 hours ).
+
+Thank you...
