@@ -1,13 +1,69 @@
 #!/usr/bin/env tclsh
 puts {Project flow will be executed as follows:
- 1) Synthesis
- 2) Formal verification ##needs internet access##
- 3) Gate Level Simulation
- 4) Placing and Rounting}
+ 1) RTL Verification
+ 2) Synthesis
+ 3) Formal verification ##needs internet access##
+ 4) Gate Level Simulation
+ 5) Placing and Rounting}
 
 puts {
 --------------------------
-1) Starting Synthesis ...
+1) RTL Verification ...
+----------------------------}
+flush stdout
+cd ./tb
+puts "Moved current directroy to [pwd]"
+flush stdout
+
+# Remove existing files before copying
+
+foreach file {
+    ./hamming_transeiver.v
+    ./transmitter.v
+    ./receiver.v
+} {
+    if {[file exists $file]} {
+        file delete -force $file
+        puts "Deleted existing file: $file"
+    }
+}
+
+file copy ../rtl/hamming_transeiver.v ./hamming_transeiver.v
+file copy ../rtl/transmitter.v ./transmitter.v
+file copy ../rtl/receiver.v ./receiver.v
+
+
+file delete -force ./logs
+file mkdir ./logs
+puts "Created logs folder in tb folder succesfully!"
+flush stdout
+puts "Opennig ModelSIM simulation..."
+flush stdout
+set status [catch {
+    exec vsim -c -do run_sim.do |& tee ./logs/sim.log >@ stdout
+} result]
+flush stdout
+if {$status != 0} {
+    puts "ERROR: RTL-Verification Simulation failed!"
+    puts $result
+    exit 1
+}
+
+
+puts {----------------------------
+Verifiction done successfully!
+      Check TB folder
+----------------------------}
+cd ../
+
+puts "Moved current directroy to [pwd]"
+flush stdout
+
+#########################################
+
+puts {
+--------------------------
+2) Starting Synthesis ...
 ----------------------------}
 flush stdout
 
@@ -18,8 +74,18 @@ flush stdout
 
 puts "Opennig Design compiler and starting synthesis..."
 flush stdout
-exec bash -o pipefail -c {
-    dc_shell -f ./syn/scripts/syn.tcl 2>&1 | tee ./syn/logs/syn.log
+
+set status [catch {
+     exec bash -o pipefail -c {
+        dc_shell -f ./syn/scripts/syn.tcl 2>&1 | tee ./syn/logs/syn.log
+    } >@stdout 2>@stderr
+} result]
+flush stdout
+
+if {$status != 0} {
+    puts "ERROR: Synthesis failed!"
+    puts $result
+    exit 1
 }
 
 puts {----------------------------
@@ -32,7 +98,7 @@ flush stdout
 
 puts {
 ---------------------------------
-2)Starting Formal Verification...
+3)Starting Formal Verification...
 ---------------------------------}
 flush stdout
 
@@ -49,23 +115,37 @@ puts "Moved current directroy to [pwd]"
 flush stdout
 puts "Opennig formality..."
 flush stdout
-exec bash -o pipefail -c {
-    fm_shell -f ./scripts/fm_run.tcl 2>&1 | tee ./logs/formal.log
+
+set status [catch {
+     exec bash -o pipefail -c {
+        fm_shell -f ./scripts/fm_run.tcl 2>&1 | tee ./logs/formal.log
+    } >@stdout 2>@stderr
+} result]
+flush stdout
+
+if {$status != 0} {
+    puts "ERROR: Formality failed!"
+    puts $result
+    exit 1
 }
+
 
 puts {---------------------------------
 Formality done successfully!!
 ---------------------------------}
+
+cd ../
+puts "Moved current directroy to [pwd]"
 flush stdout
 
 #####################################
 
 puts {
 ---------------------------------
-3)Gate Level Simulation...
+4)Gate Level Simulation...
 ---------------------------------}
 flush stdout
-cd ../gls
+cd ./gls
 puts "Moved current directroy to [pwd]"
 flush stdout
 
