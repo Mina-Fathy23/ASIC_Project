@@ -268,7 +268,34 @@ if {$status != 0} {
     exit 1
 }
 
+cd ../
+puts "Moved current directroy to [pwd]"
+flush stdout
+
 puts {---------------------------------
 Gate-Level Simulation completed successfully!
 ---------------------------------}
 flush stdout
+
+#########################################
+
+puts {
+---------------------------------
+5)Placing and Routing ...
+---------------------------------}
+flush stdout
+
+cd ./pnr
+puts "Moved current directroy to [pwd]"
+flush stdout
+
+source ./run_pnr.tcl
+
+
+puts {---------------------------------
+Placing and Routing completed successfully!
+---------------------------------}
+flush stdout
+
+
+
