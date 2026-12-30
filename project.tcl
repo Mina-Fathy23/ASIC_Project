@@ -1,6 +1,7 @@
 #!/usr/bin/env tclsh
 puts {Project flow will be executed as follows:
  1) RTL Verification
+ 1b) RTL check against MATLAB results
  2) Synthesis
  3) Formal verification ##needs internet access##
  4) Gate Level Simulation
@@ -57,6 +58,77 @@ Verifiction done successfully!
 cd ../
 
 puts "Moved current directroy to [pwd]"
+flush stdout
+
+#########################################
+# 1b) RTL check against the MATLAB results (bonus)
+#     Runs tb/TB_matlab.v with the packets made by MATLAB
+#     and compares the RTL output with the MATLAB expected output.
+#     To make new vectors, run matlab/verify_rtl.m (see matlab/README.md)
+#########################################
+
+puts {
+---------------------------------
+1b) RTL check against MATLAB results...
+---------------------------------}
+flush stdout
+
+set exp_file ./vectors/expected/expected.txt
+set rtl_file ./vectors/rtl_output/rtl_output.txt
+file delete -force $rtl_file
+file mkdir ./sim/logs
+
+set status [catch {
+    if {![file exists ./sim/work]} { exec vlib ./sim/work }
+    exec vlog -work ./sim/work ./rtl/transmitter.v ./rtl/receiver.v ./tb/TB_matlab.v |& tee ./sim/logs/matlab_check.log >@ stdout
+    exec vsim -c -lib ./sim/work TB_matlab -do "run -all; quit -f" |& tee -a ./sim/logs/matlab_check.log >@ stdout
+} result]
+flush stdout
+if {$status != 0 || ![file exists $rtl_file]} {
+    puts "ERROR: TB_matlab simulation failed! See sim/logs/matlab_check.log"
+    puts $result
+    exit 1
+}
+
+# Read both files, one packet per line
+set f [open $exp_file]; set expected [split [string trim [read $f]] "\n"]; close $f
+set f [open $rtl_file]; set rtl      [split [string trim [read $f]] "\n"]; close $f
+if {[llength $rtl] != [llength $expected]} {
+    puts "ERROR: expected [llength $expected] packets, RTL gave [llength $rtl]"
+    exit 1
+}
+
+# Compare every character, except '-' (not compared, see matlab/README.md)
+set names {"Clean packets (all payloads)" "Header 1-bit errors" "Header 2-bit errors" \
+           "Payload 1-bit errors" "Payload 2-bit errors"}
+set sizes {2048 15 105 30 210}
+set i 0
+set total_fail 0
+foreach name $names size $sizes {
+    set pass 0
+    for {set n 0} {$n < $size} {incr n; incr i} {
+        set e [string trim [lindex $expected $i]]
+        set r [string trim [lindex $rtl $i]]
+        set ok [expr {[string length $e] == [string length $r]}]
+        for {set c 0} {$ok && $c < [string length $e]} {incr c} {
+            set ch [string index $e $c]
+            if {$ch ne "-" && $ch ne [string index $r $c]} { set ok 0 }
+        }
+        if {$ok} { incr pass } elseif {$total_fail < 5} {
+            puts "Packet [expr {$i + 1}] ($name)\n  expected $e\n  RTL      $r"
+        }
+        if {!$ok} { incr total_fail }
+    }
+    puts [format "%-30s %4d / %4d passed" $name $pass $size]
+}
+if {$total_fail > 0} {
+    puts "ERROR: $total_fail packets do not match the MATLAB results!"
+    exit 1
+}
+
+puts {---------------------------------
+RTL matches the MATLAB results!
+---------------------------------}
 flush stdout
 
 #########################################
