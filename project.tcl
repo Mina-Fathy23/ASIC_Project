@@ -104,6 +104,9 @@ set names {"Clean packets (all payloads)" "Header 1-bit errors" "Header 2-bit er
 set sizes {2048 15 105 30 210}
 set i 0
 set total_fail 0
+
+set log [open ./sim/logs/matlab_check.log a]     
+
 foreach name $names size $sizes {
     set pass 0
     for {set n 0} {$n < $size} {incr n; incr i} {
@@ -120,15 +123,21 @@ foreach name $names size $sizes {
         if {!$ok} { incr total_fail }
     }
     puts [format "%-30s %4d / %4d passed" $name $pass $size]
+    puts $log [format "%-30s %4d / %4d passed" $name $pass $size]
 }
 if {$total_fail > 0} {
     puts "ERROR: $total_fail packets do not match the MATLAB results!"
+    puts $log "ERROR: $total_fail packets do not match the MATLAB results!"  
+    close $log
     exit 1
 }
 
-puts {---------------------------------
+set msg {---------------------------------
 RTL matches the MATLAB results!
 ---------------------------------}
+puts $msg
+puts $log $msg                                                    
+close $log     
 flush stdout
 
 #########################################

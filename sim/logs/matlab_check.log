@@ -1,0 +1,38 @@
+Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+-- Compiling module hamming_transmitter
+-- Compiling module hamming_receiver
+-- Compiling module TB_matlab
+
+Top level modules:
+	TB_matlab
+Reading /usr/MentorGraphics/modelsim6/modeltech/tcl/vsim/pref.tcl 
+
+# 6.5f
+
+# vsim -do {run -all; quit -f} -lib ./sim/work -c TB_matlab 
+# //  ModelSim SE-64 6.5f Jun 16 2010 Linux 2.6.32-431.29.2.el6.x86_64
+# //
+# //  Copyright 1991-2010 Mentor Graphics Corporation
+# //              All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND 
+# //  PROPRIETARY INFORMATION WHICH IS THE PROPERTY
+# //  OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+# //  AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.TB_matlab(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'hamming_transmitter' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /TB_matlab/tx
+# ** Warning: (vsim-3009) [TSCALE] - Module 'hamming_receiver' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /TB_matlab/rx
+# run -all 
+# ** Note: $finish    : ./tb/TB_matlab.v(64)
+#    Time: 96340 ns  Iteration: 1  Instance: /TB_matlab
+Clean packets (all payloads)   2048 / 2048 passed
+Header 1-bit errors              15 /   15 passed
+Header 2-bit errors             105 /  105 passed
+Payload 1-bit errors             30 /   30 passed
+Payload 2-bit errors            210 /  210 passed
+---------------------------------
+RTL matches the MATLAB results!
+---------------------------------
