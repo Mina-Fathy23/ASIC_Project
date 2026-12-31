@@ -6,7 +6,7 @@ Report : timing
         -max_paths 10
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Tue Dec  4 05:26:12 2018
+Date   : Wed Dec 19 05:15:25 2018
 ****************************************
 
 Operating Conditions: worst_low   Library: NangateOpenCellLibrary_ss0p95vn40c

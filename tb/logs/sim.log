@@ -3,7 +3,7 @@ Reading /usr/MentorGraphics/modelsim6/modeltech/tcl/vsim/pref.tcl
 # 6.5f
 
 # do run_sim.do 
-# /home/ahesham/Desktop/mina_asic/tb
+# /home/ahesham/Desktop/mina_asic/ASIC_Project/tb
 # Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
 # -- Compiling module hamming_transmitter
 # 

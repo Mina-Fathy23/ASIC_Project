@@ -3,7 +3,7 @@ Reading /usr/MentorGraphics/modelsim6/modeltech/tcl/vsim/pref.tcl
 # 6.5f
 
 # do run_gls.do 
-# /home/ahesham/Desktop/mina_asic/gls
+# /home/ahesham/Desktop/mina_asic/ASIC_Project/gls
 # Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
 # -- Compiling module AND2_X1
 # -- Compiling module AND2_X2
@@ -187,7 +187,7 @@ Reading /usr/MentorGraphics/modelsim6/modeltech/tcl/vsim/pref.tcl
 # -- Compiling module XOR2_X1
 # -- Compiling module XOR2_X2
 # ** Error: /usr/MentorGraphics/modelsim6/modeltech/linux_x86_64/vlog failed.
-# Executing ONERROR command at macro ./run_gls.do line 14
+# Executing ONERROR command at macro ./run_gls.do line 15
 # Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
 # -- Compiling module hamming_transmitter
 # -- Compiling module hamming_receiver

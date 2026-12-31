@@ -27,6 +27,8 @@ sh mkdir -p syn/netlist
 
 define_design_lib work -path ./syn/work
 
+set_svf ./syn/netlist/${design}.svf
+
 analyze -library work -format verilog ./rtl/${design}.v
 analyze -library work -format verilog ./rtl/transmitter.v
 analyze -library work -format verilog ./rtl/receiver.v
@@ -81,3 +83,8 @@ set verilogout_equation false
 write -hierarchy -format verilog -output syn/netlist/${design}.v
 write -f ddc -hierarchy -output syn/netlist/${design}.ddc
 write_sdf syn/netlist/${design}.sdf
+
+set_svf -off
+
+quit
+

@@ -18,7 +18,7 @@ controlling such use and disclosure.
 
 Build: 2415091
 Hostname: localhost.localdomain (RHEL64)
-Current time: Tue Dec  4 05:26:18 2018
+Current time: Wed Dec 19 05:15:36 2018
 
 Loading db file '/usr/synopsys/Formality/libraries/syn/gtech.db'
 ##NOTE: make sure the network is connected before running formality
@@ -43,9 +43,9 @@ read_verilog -container r [list     "../rtl/transmitter.v"     "../rtl/receiver.
 No target library specified, default is WORK
 Initializing DesignWare ...
 Initialization Complete
-Loading verilog file '/home/ahesham/Desktop/mina_asic/rtl/transmitter.v'
-Loading verilog file '/home/ahesham/Desktop/mina_asic/rtl/receiver.v'
-Loading verilog file '/home/ahesham/Desktop/mina_asic/rtl/hamming_transeiver.v'
+Loading verilog file '/home/ahesham/Desktop/mina_asic/ASIC_Project/rtl/transmitter.v'
+Loading verilog file '/home/ahesham/Desktop/mina_asic/ASIC_Project/rtl/receiver.v'
+Loading verilog file '/home/ahesham/Desktop/mina_asic/ASIC_Project/rtl/hamming_transeiver.v'
 Current container set to 'r'
 1
 #read_db -container r [list $SSLIB]
@@ -75,7 +75,7 @@ Reference design set to 'r:/WORK/hamming_transeiver'
 #set_implementation_design i:/WORK/${design}
 read_verilog -container i "../syn/netlist/${design}.v"
 No target library specified, default is WORK
-Loading verilog file '/home/ahesham/Desktop/mina_asic/syn/netlist/hamming_transeiver.v'
+Loading verilog file '/home/ahesham/Desktop/mina_asic/ASIC_Project/syn/netlist/hamming_transeiver.v'
 Current container set to 'i'
 1
 set_top i:/WORK/${design}
@@ -220,9 +220,9 @@ Information: Defining new variable 'SSLIB'. (CMD-041)
 Information: Defining new variable 'successful'. (CMD-041)
 Information: Defining new variable 'hdlin_infer_enumerated_types'. (CMD-041)
 
-Maximum memory usage for this session: 174492 KB
-CPU usage for this session: 2 seconds
-Current time: Tue Dec  4 05:26:19 2018
-Elapsed time: 1 seconds
+Maximum memory usage for this session: 174556 KB
+CPU usage for this session: 2.37 seconds
+Current time: Wed Dec 19 05:15:40 2018
+Elapsed time: 4 seconds
 
 Thank you for using Formality (R)!

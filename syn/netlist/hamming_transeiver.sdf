@@ -1,7 +1,7 @@
 (DELAYFILE
 (SDFVERSION "OVI 2.1")
 (DESIGN "hamming_transeiver")
-(DATE "Tue Dec  4 05:26:13 2018")
+(DATE "Wed Dec 19 05:15:27 2018")
 (VENDOR "NangateOpenCellLibrary_ss0p95vn40c")
 (PROGRAM "Synopsys Design Compiler cmos")
 (VERSION "G-2012.06-SP2")

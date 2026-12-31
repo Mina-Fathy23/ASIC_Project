@@ -69,4 +69,5 @@ analyze_points -failing
 report_status > ./reports/formality_verification_result.rpt
 ########################### Start GUI ############################# 
 #start_gui
+quit
 

@@ -3,7 +3,7 @@
 Report : qor
 Design : hamming_transeiver
 Version: G-2012.06-SP2
-Date   : Tue Dec  4 05:26:12 2018
+Date   : Wed Dec 19 05:15:25 2018
 ****************************************
 
 
@@ -58,11 +58,11 @@ Date   : Tue Dec  4 05:26:12 2018
 
   Compile CPU Statistics
   -----------------------------------------
-  Resource Sharing:                    0.04
-  Logic Optimization:                  0.14
-  Mapping Optimization:                0.14
+  Resource Sharing:                    0.05
+  Logic Optimization:                  0.16
+  Mapping Optimization:                0.16
   -----------------------------------------
-  Overall Compile Time:                1.77
-  Overall Compile Wall Clock Time:     2.13
+  Overall Compile Time:                1.83
+  Overall Compile Wall Clock Time:     7.62
 
 1
