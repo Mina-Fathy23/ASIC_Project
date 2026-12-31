@@ -1,0 +1,19 @@
+ 
+****************************************
+Report : clock timing
+        -type skew
+        -nworst 1
+        -setup
+Design : hamming_transeiver
+Version: G-2012.06-ICC-SP2
+Date   : Wed Dec 12 16:23:43 2018
+****************************************
+
+  Clock: clk
+  Clock Pin                              Latency             Skew
+----------------------------------------------------------------------------
+  receiver/cs_reg_0_/CK                  0.00                          wrp-+
+  receiver/Rx_data_reg_8_/CK             0.00                0.00      wrp-+
+----------------------------------------------------------------------------
+
+1

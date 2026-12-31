@@ -1,0 +1,10 @@
+RTL check against the golden model (Octave 11.3.0, Icarus Verilog)
+
+Clean packets (all payloads)   2048 / 2048 passed
+Header 1-bit errors              15 /   15 passed
+Header 2-bit errors             105 /  105 passed
+Payload 1-bit errors             30 /   30 passed
+Payload 2-bit errors            210 /  210 passed
+TOTAL                          2408 / 2408 passed
+
+RESULT: PASS

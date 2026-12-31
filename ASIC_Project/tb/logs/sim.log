@@ -1,0 +1,66 @@
+Reading /usr/MentorGraphics/modelsim6/modeltech/tcl/vsim/pref.tcl 
+
+# 6.5f
+
+# do run_sim.do 
+# /home/ahesham/Desktop/mina_asic/tb
+# Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+# -- Compiling module hamming_transmitter
+# 
+# Top level modules:
+# 	hamming_transmitter
+# Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+# -- Compiling module hamming_receiver
+# 
+# Top level modules:
+# 	hamming_receiver
+# Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+# -- Compiling module hamming_transeiver
+# 
+# Top level modules:
+# 	hamming_transeiver
+# Model Technology ModelSim SE-64 vlog 6.5f Compiler 2010.06 Jun 16 2010
+# -- Compiling module tb_hamming_project
+# 
+# Top level modules:
+# 	tb_hamming_project
+# vsim -gui -voptargs=\"+acc\" -onfinish exit work.tb_hamming_project 
+# ** Note: (vsim-3812) Design is being optimized...
+# //  ModelSim SE-64 6.5f Jun 16 2010 Linux 2.6.32-431.29.2.el6.x86_64
+# //
+# //  Copyright 1991-2010 Mentor Graphics Corporation
+# //              All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND 
+# //  PROPRIETARY INFORMATION WHICH IS THE PROPERTY
+# //  OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+# //  AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.tb_hamming_project(fast)
+# Loading work.hamming_transmitter(fast)
+# Loading work.hamming_receiver(fast)
+# Loading work.hamming_transeiver(fast)
+# 
+#  1 TX test - all 2048 data values
+# 
+#  2 RX clean packets
+# 
+#  3 RX test - all 2048 data values
+# 
+#  4 Header single-bit errors
+# 
+#  5 Header double-bit errors
+# 
+#  6 Payload single-bit errors
+# 
+#  7 Payload double-bit errors
+# 
+#  8 RX idle and noise test
+# 
+#  9 Reset during transmission
+# 
+#  10 Top-level test
+# Checks performed: 34381
+# Errors found: 0
+# ** Note: $finish    : TB.v(640)
+#    Time: 200346 ns  Iteration: 0  Instance: /tb_hamming_project

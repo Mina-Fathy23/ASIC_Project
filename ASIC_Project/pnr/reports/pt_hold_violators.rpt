@@ -1,0 +1,22 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : hamming_transeiver
+Version: G-2012.06-SP2
+Date   : Wed Dec 12 16:29:33 2018
+****************************************
+
+
+
+
+
+   max_area
+
+                             Required        Actual
+   Design                       Area           Area          Slack
+   -----------------------------------------------------------------
+   hamming_transeiver           0.00         206.15        -206.15  (VIOLATED)
+
+
+1

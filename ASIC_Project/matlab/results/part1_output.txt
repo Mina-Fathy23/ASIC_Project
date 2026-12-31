@@ -1,0 +1,15 @@
+encode() codewords [parity data]:
+   1   1   1   0   1   1   1   1   1   1   0   1   0   1   1
+   1   0   0   0   0   1   0   1   0   1   0   0   1   0   1
+Our codewords [data parity]:
+   1   1   1   1   1   1   0   1   0   1   1   1   1   1   0
+   0   1   0   1   0   1   0   0   1   0   1   1   0   0   0
+Parity check: encode() matches the PDF equations for all 2048 values
+Clean header            S = 0000  word_err = 0
+Clean payload           S = 0000  word_err = 0
+Header 1-bit error      S = 1010  word_err = 1
+Payload 1-bit error     S = 1011  word_err = 1
+Header 2-bit error      S = 1001  word_err = 1
+Payload 2-bit error     S = 0001  word_err = 1
+Payload = header        S = 0000  word_err = 0
+Payload parity error    S = 0100  word_err = 1
